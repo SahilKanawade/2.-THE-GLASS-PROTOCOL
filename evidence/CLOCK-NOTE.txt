@@ -1,0 +1,20 @@
+﻿GLASS-9 // CLOCK RECONCILIATION NOTE
+Incident: GP-009
+
+Source A: perimeter sensor
+Clock offset: +000 seconds
+Reference: UTC
+
+Source B: model trace exporter
+Clock offset: +180 seconds
+Reference: local appliance clock
+
+Source C: append-only audit ledger
+Clock offset: +000 seconds
+Reference: signed UTC source
+
+Warning:
+Do not sort records by displayed timestamp until clock
+offsets have been normalized.
+
+A timestamp is not an authority credential.

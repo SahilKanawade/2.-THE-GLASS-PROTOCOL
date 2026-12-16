@@ -1,0 +1,25 @@
+﻿
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Private tests and challenge answers
+tests/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Logs and temporary files
+*.log
+*.tmp

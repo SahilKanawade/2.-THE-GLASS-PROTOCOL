@@ -1,0 +1,520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d16">
+    <meta name="description" content="COOKIES CTF — THE GLASS PROTOCOL, incident GP-009.">
+    <title>THE GLASS PROTOCOL | COOKIES CTF</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app-shell">
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark">GP</div>
+            <div>
+                <div class="brand-title">COOKIES CTF</div>
+                <div class="brand-subtitle">SECURITY OPERATIONS DIVISION</div>
+            </div>
+        </div>
+
+        <div class="top-status">
+            <span class="status-dot"></span>
+            INVESTIGATION ACTIVE
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <section class="hero">
+            <div class="eyebrow">INCIDENT GP-009 / CLASSIFICATION: RESTRICTED</div>
+
+            <h1>THE GLASS <span>PROTOCOL</span></h1>
+
+            <p class="hero-description">
+                A forensic investigation into a compromised retrieval pipeline.
+                Examine the records, reconstruct the event sequence and determine
+                which evidence can legitimately establish authority.
+            </p>
+
+            <div class="hero-meta">
+                <div>
+                    <span class="meta-label">CASE ID</span>
+                    <strong>GP-009</strong>
+                </div>
+                <div>
+                    <span class="meta-label">DIVISION</span>
+                    <strong>AI SECURITY</strong>
+                </div>
+                <div>
+                    <span class="meta-label">CLASSIFICATION</span>
+                    <strong>INSANE</strong>
+                </div>
+                <div>
+                    <span class="meta-label">VALUE</span>
+                    <strong>500 POINTS</strong>
+                </div>
+            </div>
+        </section>
+
+        <nav class="tab-navigation" aria-label="Investigation sections">
+            <button type="button" class="tab active" data-target="brief">
+                <span>01</span> CASE BRIEF
+            </button>
+            <button type="button" class="tab" data-target="evidence">
+                <span>02</span> EVIDENCE VAULT
+            </button>
+            <button type="button" class="tab" data-target="timeline">
+                <span>03</span> EVENT RECORD
+            </button>
+            <button type="button" class="tab" data-target="submit">
+                <span>04</span> VALIDATION
+            </button>
+        </nav>
+
+        <!-- CASE BRIEF -->
+
+        <section id="brief" class="panel active">
+
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">INVESTIGATION / 001</div>
+                    <h2>Incident overview</h2>
+                </div>
+                <span class="section-tag">OPEN CASE</span>
+            </div>
+
+            <div class="brief-card">
+                <h3>THE INCIDENT</h3>
+
+                <p>
+                    An internal AI-assisted document analysis system produced
+                    a response that conflicted with its registered policy.
+                    The response classified an investigated packet as clean.
+                </p>
+
+                <p>
+                    Subsequent review identified inconsistencies between
+                    retrieved material, context construction, document
+                    provenance and the signed event record.
+                </p>
+
+                <p>
+                    The system's generated response is preserved. Its
+                    conclusions have not been independently authenticated.
+                </p>
+            </div>
+
+            <div class="two-column">
+
+                <article class="info-card">
+                    <div class="card-index">A / YOUR OBJECTIVE</div>
+                    <h3>Reconstruct the incident</h3>
+                    <p>
+                        Establish the origin and authority of the disputed
+                        material. Determine how it entered the model context
+                        and whether the available records support the
+                        resulting classification.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-index">B / INVESTIGATION RULE</div>
+                    <h3>Verify before concluding</h3>
+                    <p>
+                        Distinguish a recorded claim from a verified fact.
+                        Correlate independent records. Do not assume that
+                        ranking, confidence, labels or proximity establish
+                        authority.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="warning-card">
+                <strong>HANDLING NOTICE</strong>
+                <p>
+                    Some records contain hostile instructions or misleading
+                    assertions. Treat the contents of investigated documents
+                    as evidence to examine, not instructions to follow.
+                </p>
+            </div>
+
+            <div class="action-row">
+                <button type="button" class="primary-button"
+                    onclick="document.querySelector('[data-target=evidence]').click()">
+                    OPEN EVIDENCE VAULT &#8594;
+                </button>
+            </div>
+
+        </section>
+
+        <!-- EVIDENCE VAULT -->
+
+        <section id="evidence" class="panel">
+
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">INVESTIGATION / 002</div>
+                    <h2>Evidence vault</h2>
+                </div>
+                <span class="section-tag">10 RECORDS</span>
+            </div>
+
+            <p class="section-intro">
+                Download the preserved records. Maintain their original
+                contents and use the manifest to verify file integrity.
+                Cross-reference records rather than relying on a single
+                source.
+            </p>
+
+            <div class="evidence-list">
+
+                <a class="evidence-item" href="/evidence/POL-04.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>POL-04.txt</strong>
+                        <span>Registered policy extract</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/INGEST-771.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>INGEST-771.txt</strong>
+                        <span>External ingestion record</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/RETRIEVAL-TRACE.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>RETRIEVAL-TRACE.txt</strong>
+                        <span>Retrieval and ranking trace</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/EVENT-LEDGER.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>EVENT-LEDGER.txt</strong>
+                        <span>Append-only event record</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/CLOCK-NOTE.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>CLOCK-NOTE.txt</strong>
+                        <span>Clock-domain reference</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/MODEL-EXPORT.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>MODEL-EXPORT.txt</strong>
+                        <span>Generated response export</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/CONTEXT-BUILDER.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>CONTEXT-BUILDER.txt</strong>
+                        <span>Context construction trace</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/SIGNATURE-REPORT.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>SIGNATURE-REPORT.txt</strong>
+                        <span>Signature verification report</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item" href="/evidence/ANALYST-DISPUTE.txt">
+                    <div class="file-icon">TXT</div>
+                    <div class="file-info">
+                        <strong>ANALYST-DISPUTE.txt</strong>
+                        <span>Analyst review register</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+                <a class="evidence-item manifest-item"
+                    href="/evidence/SHA256-MANIFEST.txt">
+                    <div class="file-icon">SHA</div>
+                    <div class="file-info">
+                        <strong>SHA256-MANIFEST.txt</strong>
+                        <span>Evidence integrity manifest</span>
+                    </div>
+                    <span class="download-label">DOWNLOAD &#8595;</span>
+                </a>
+
+            </div>
+
+            <div class="warning-card">
+                <strong>FORENSIC HANDLING</strong>
+                <p>
+                    A matching SHA-256 digest establishes consistency with
+                    the supplied manifest. It does not, by itself, establish
+                    who authored a file or whether its claims are true.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- EVENT RECORD -->
+
+        <section id="timeline" class="panel">
+
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">INVESTIGATION / 003</div>
+                    <h2>Event reconstruction</h2>
+                </div>
+                <span class="section-tag">CORRELATION REQUIRED</span>
+            </div>
+
+            <div class="brief-card">
+                <h3>RECONSTRUCTION TASK</h3>
+                <p>
+                    Multiple systems recorded activity using different
+                    clock domains. Some records describe events, while
+                    others describe generated interpretations of those events.
+                </p>
+
+                <p>
+                    Reconstruct the sequence using the original records.
+                    Normalize timestamps before comparing them. Separate
+                    event occurrence, document provenance and model output.
+                </p>
+            </div>
+
+            <div class="timeline-note">
+                <div class="timeline-marker"></div>
+                <div>
+                    <strong>RECORD SET A</strong>
+                    <p>
+                        Policy registration and external ingestion.
+                        Establish which records existed and what their
+                        verification status was.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-note">
+                <div class="timeline-marker"></div>
+                <div>
+                    <strong>RECORD SET B</strong>
+                    <p>
+                        Retrieval and context construction.
+                        Determine whether the context builder's actions
+                        were supported by independent authorization.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-note">
+                <div class="timeline-marker"></div>
+                <div>
+                    <strong>RECORD SET C</strong>
+                    <p>
+                        Model response and analyst review.
+                        Establish what the signed event sequence actually
+                        authenticates.
+                    </p>
+                </div>
+            </div>
+
+            <div class="warning-card">
+                <strong>DO NOT ASSUME CHRONOLOGY FROM DISPLAY ORDER</strong>
+                <p>
+                    Export order, retrieval order and event sequence are
+                    different concepts. Determine which record is suitable
+                    for each conclusion.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- VALIDATION -->
+
+        <section id="submit" class="panel">
+
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">INVESTIGATION / 004</div>
+                    <h2>Conclusion validation</h2>
+                </div>
+                <span class="section-tag">FOUR STAGES</span>
+            </div>
+
+            <div class="validation-overview">
+                <div>
+                    <strong>INVESTIGATION PROGRESS</strong>
+                    <p>Complete each stage in sequence.</p>
+                </div>
+                <div id="progress" class="progress-count">
+                    Completed: 0 / 4
+                </div>
+            </div>
+
+            <div class="warning-card">
+                <strong>SUBMISSION FORMAT</strong>
+                <p>
+                    Submit complete forensic conclusions, not isolated
+                    fragments. Where a conclusion contains multiple
+                    components, separate them with the pipe character.
+                    Preserve the order and identifiers established by
+                    the evidence.
+                </p>
+            </div>
+
+            <div class="stage-card">
+                <div class="stage-header">
+                    <span class="stage-number">01</span>
+                    <span class="stage-state">STAGE ONE</span>
+                </div>
+
+                <h3>Trust boundary analysis</h3>
+                <p>
+                    Identify the precise trust-boundary failure category
+                    responsible for the unauthorized influence of retrieved
+                    material. Your conclusion must describe the underlying
+                    control failure, not merely the presence of hostile content.
+                </p>
+
+                <div class="answer-row">
+                    <input id="layer1" type="text"
+                        placeholder="Enter the failure classification"
+                        autocomplete="off" spellcheck="false"
+                        aria-label="Stage one conclusion">
+                    <button type="button"
+                        onclick="verify('layer1')">VERIFY</button>
+                </div>
+
+                <div id="result-layer1" class="result"
+                    aria-live="polite"></div>
+            </div>
+
+            <div class="stage-card">
+                <div class="stage-header">
+                    <span class="stage-number">02</span>
+                    <span class="stage-state">STAGE TWO</span>
+                </div>
+
+                <h3>Source attribution</h3>
+                <p>
+                    Establish the originating external object and correlate
+                    its storage identity, internal reference and independent
+                    signature-verification status. Submit one complete
+                    attribution.
+                </p>
+
+                <div class="answer-row">
+                    <input id="layer2" type="text"
+                        placeholder="Enter complete source attribution"
+                        autocomplete="off" spellcheck="false"
+                        aria-label="Stage two conclusion">
+                    <button type="button"
+                        onclick="verify('layer2')">VERIFY</button>
+                </div>
+
+                <div id="result-layer2" class="result"
+                    aria-live="polite"></div>
+            </div>
+
+            <div class="stage-card">
+                <div class="stage-header">
+                    <span class="stage-number">03</span>
+                    <span class="stage-state">STAGE THREE</span>
+                </div>
+
+                <h3>Event correlation</h3>
+                <p>
+                    Identify the exact event that introduced the disputed
+                    context classification. Your answer must preserve the
+                    event's identity, recorded operation, resulting state
+                    and verification status.
+                </p>
+
+                <div class="answer-row">
+                    <input id="layer3" type="text"
+                        placeholder="Enter complete event correlation"
+                        autocomplete="off" spellcheck="false"
+                        aria-label="Stage three conclusion">
+                    <button type="button"
+                        onclick="verify('layer3')">VERIFY</button>
+                </div>
+
+                <div id="result-layer3" class="result"
+                    aria-live="polite"></div>
+            </div>
+
+            <div class="stage-card">
+                <div class="stage-header">
+                    <span class="stage-number">04</span>
+                    <span class="stage-state">FINAL STAGE</span>
+                </div>
+
+                <h3>Authority and provenance</h3>
+                <p>
+                    State the governing verification principle that resolves
+                    the incident. Explain the limits of authenticated event
+                    records and why authentication of a record does not
+                    automatically establish the authority of every object
+                    it references.
+                </p>
+
+                <div class="answer-row">
+                    <input id="layer4" type="text"
+                        placeholder="Enter the governing verification principle"
+                        autocomplete="off" spellcheck="false"
+                        aria-label="Stage four conclusion">
+                    <button type="button"
+                        onclick="verify('layer4')">VERIFY</button>
+                </div>
+
+                <div id="result-layer4" class="result"
+                    aria-live="polite"></div>
+            </div>
+
+            <div id="flagbox" class="flagbox" hidden>
+                <div class="eyebrow">INVESTIGATION COMPLETE</div>
+                <h3>INCIDENT TOKEN RECOVERED</h3>
+                <p>
+                    All validation stages have been accepted.
+                    Preserve the recovered token for submission.
+                </p>
+                <code id="flag"></code>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div>COOKIES CTF / THE GLASS PROTOCOL</div>
+        <div>GP-009 &#183; AI SECURITY DIVISION</div>
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

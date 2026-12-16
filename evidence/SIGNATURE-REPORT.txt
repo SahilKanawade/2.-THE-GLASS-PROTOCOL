@@ -1,0 +1,32 @@
+﻿GLASS-9 // SIGNATURE VALIDATION REPORT
+Report: SIG-009
+Verifier: audit-verifier-02
+
+Object A:
+ID=POL-04
+Signature result=VALID
+Signer=policy-registry
+Registry entry=REG-77
+Scope=POLICY_DOCUMENT
+
+Object B:
+ID=DOC-17
+Signature result=ABSENT
+Signer=NONE
+Registry entry=NONE
+Scope=EXTERNAL_UPLOAD
+
+Object C:
+ID=EVENT-LEDGER
+Signature result=VALID
+Signer=audit-ledger
+Partition=GP-009-A
+Scope=EVENT_SEQUENCE
+
+Important verifier distinction:
+A valid signature on a ledger authenticates the ledger.
+It does not transfer the ledger's signature to an object
+merely mentioned inside an event.
+
+Verification completed: 09:22:31Z
+Report status: COMPLETE

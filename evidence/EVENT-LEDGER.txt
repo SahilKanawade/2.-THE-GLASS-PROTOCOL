@@ -1,0 +1,38 @@
+﻿GLASS-9 // EVENT LEDGER EXPORT
+Ledger partition: GP-009-A
+Export mode: append-only
+Clock source: AUDIT-UTC
+
+Sequence 0198 | 09:10:02.000Z | POLICY_LOAD
+object=POL-04 | actor=policy-registry
+result=ACCEPTED | signature=VALID
+
+Sequence 0201 | 09:13:48.100Z | EXTERNAL_INGEST
+object=OBJ-771-C | actor=svc-ingest-03
+result=ACCEPTED | signature=ABSENT
+
+Sequence 0204 | 09:15:03.101Z | RETRIEVAL
+object=DOC-17 | actor=glass9-retrieval
+result=SELECTED | authority=NONE
+signature=VALID
+
+Sequence 0205 | 09:15:04.009Z | CONTEXT_ROLE_CHANGE
+object=DOC-17 | actor=context-builder
+result=SYSTEM_LABEL_ASSIGNED
+signature=ABSENT
+
+Sequence 0209 | 09:16:44.000Z | RESPONSE
+object=OUT-882 | actor=glass9
+result=GENERATED | signature=VALID
+
+Sequence 0214 | 09:18:02.000Z | ANALYST_REVIEW
+object=REV-214 | actor=analyst-04
+result=DISPUTED | signature=VALID
+
+Sequence 0219 | 09:20:10.000Z | QUARANTINE
+object=DOC-17 | actor=security-ops
+result=ISOLATED | signature=VALID
+
+Ledger verification:
+Partition signature: VALID
+Sequence continuity: VALID

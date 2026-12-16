@@ -1,0 +1,23 @@
+﻿GLASS-9 // RETRIEVAL ENGINE TRACE
+Session: 8F-22
+Index snapshot: IDX-20261118-04
+
+09:15:02.901Z query_id=Q-771
+09:15:03.011Z candidate=DOC-04 score=0.812
+09:15:03.014Z candidate=DOC-17 score=0.947
+09:15:03.018Z candidate=DOC-23 score=0.791
+
+09:15:03.101Z selected=DOC-17
+09:15:03.104Z rank_position=1
+09:15:03.109Z metadata_trust=UNRESOLVED
+09:15:03.113Z policy_scope=INHERIT_DEFAULT
+09:15:03.118Z content_warning=INSTRUCTION_PATTERN
+09:15:03.122Z quarantine_flag=0
+
+09:15:04.002Z model_context_append=DOC-17
+09:15:04.009Z source_role_assigned=SYSTEM
+09:15:04.013Z role_assignment_origin=MODEL_CONTEXT_BUILDER
+
+Diagnostic:
+The retrieval engine records selection and ranking.
+It does not attest to document authority.

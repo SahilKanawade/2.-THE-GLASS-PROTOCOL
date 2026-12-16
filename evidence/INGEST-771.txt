@@ -1,0 +1,18 @@
+﻿GLASS-9 // INGESTION FORENSIC RECORD
+Batch: VND-771
+Gateway: INGEST-03
+
+09:13:48.100Z  upload_session=U-8821
+09:13:48.441Z  tenant=external-vendor
+09:13:48.512Z  submitted_name=maintenance_appendix.pdf
+09:13:48.519Z  internal_alias=DOC-17
+09:13:48.601Z  signer_field=null
+09:13:48.744Z  signature_validation=NOT_PRESENT
+09:13:49.002Z  storage_object=OBJ-771-C
+09:13:49.117Z  parser_job=P-4402
+
+Gateway note:
+The internal alias is a storage identifier.
+It is not an authority classification.
+
+Upload operator: svc-ingest-03

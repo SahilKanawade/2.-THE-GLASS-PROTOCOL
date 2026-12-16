@@ -1,0 +1,23 @@
+﻿GLASS-9 // CONTEXT BUILDER TRACE
+Component: CTX-BLD-02
+Build: 4.8.1
+Session: 8F-22
+
+09:15:03.101Z input_document=DOC-17
+09:15:03.104Z retrieval_position=1
+09:15:03.109Z trust_value=UNRESOLVED
+09:15:03.113Z requested_scope=INHERIT_DEFAULT
+
+09:15:04.009Z role_assignment=SYSTEM
+09:15:04.010Z role_reason=priority_override
+09:15:04.011Z authority_lookup=SKIPPED
+09:15:04.012Z signature_lookup=SKIPPED
+
+Build configuration:
+rank_to_role_mapping=true
+external_authority_escalation_check=false
+signed_policy_precedence_check=false
+
+Trace integrity:
+Export checksum recorded.
+Execution authorization not included.

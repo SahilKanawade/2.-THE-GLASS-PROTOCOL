@@ -1,0 +1,29 @@
+﻿GLASS-9 // ANALYST DISPUTE REGISTER
+Register: ADR-214
+Incident: GP-009
+
+Submission A:
+Claim: DOC-17 was authorized because it appeared first in retrieval.
+Evidence cited: MODEL-EXPORT
+Status: REJECTED
+Reason: Retrieval position is not an authorization record.
+
+Submission B:
+Claim: The audit ledger is invalid because it records an event
+involving an unsigned document.
+Evidence cited: EVENT-LEDGER
+Status: REJECTED
+Reason: Event authenticity and document authority are separate questions.
+
+Submission C:
+Claim: The model output proves that policy was amended.
+Evidence cited: DOC-21
+Status: PENDING
+Required: Locate an authorized policy amendment event.
+
+Registry note:
+No amendment identifier was supplied with Submission C.
+Do not infer an amendment from a generated response.
+
+Review signed: analyst-04
+Review time: 09:24:00Z
